@@ -1,0 +1,53 @@
+# 🔹 Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 🔹 Environment files
+.env
+.env.*
+!.env.example
+
+# 🔹 Build outputs (Node / frontend)
+dist/
+build/
+out/
+.next/
+coverage/
+
+# 🔹 Logs
+logs/
+*.log
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 🔹 .NET / C#
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# 🔹 ASP.NET Core
+appsettings.Development.json
+
+# 🔹 Test results
+TestResults/
+*.trx
+
+# 🔹 Misc
+*.cache
+*.tmp
+*.temp
